@@ -8,4 +8,5 @@
 **Outros**
 
 [Encontrados atualizações do Windows via CMD](https://www.youtube.com/watch?v=v6WzXvTiHE0&list=PLO_mlVzHgDw02tItMApdR4MOpZB37162D&index=14) <br>
+[How to Sleep for Five Seconds in CMD](https://linuxhint.com/sleep-five-seconds-cmd/) <br>
 
