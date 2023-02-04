@@ -4,6 +4,7 @@
 1 - [Curso CMD Batch Script ](https://www.youtube.com/watch?v=wru9jNgBvaI&list=PLO_mlVzHgDw02tItMApdR4MOpZB37162D) - OK<br>
 2 - [Scripts em CMD](https://www.youtube.com/watch?v=l50h2RaVsug&list=PLzeGWpM8TwAQQUwuOgszahn_NNhzMiMC_) - 15 - ... <br>
 3 - [Automatizando processos no Windows com CMD e .bat](https://www.udemy.com/course/automatizandocomcmd/) <br>
+4 - [Batch Script](https://www.youtube.com/watch?v=X3X_s_pP-yc&list=PLa6oFAQSlVU9OAyD6GLwd47aZwbMtCFC3) <br>
 
 **Outros**
 
@@ -11,4 +12,7 @@
 [How to Sleep for Five Seconds in CMD](https://linuxhint.com/sleep-five-seconds-cmd/) <br>
 [Desligar/Reiniciar máquina remota por linha de comando (pt-BR)](https://social.technet.microsoft.com/wiki/contents/articles/4721.desligarreiniciar-maquina-remota-por-linha-de-comando-pt-br.aspx) <br>
 [Usando o comando Shutdown para reiniciar ou desligar um computador remotamente](https://wellingtonagapto.com.br/usando-o-comando-shutdown-para-reiniciar-ou-desligar-um-computador-remotamente/) <br>
+[]() <br>
+[]() <br>
+[]() <br>
 
