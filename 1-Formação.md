@@ -12,7 +12,6 @@
 [How to Sleep for Five Seconds in CMD](https://linuxhint.com/sleep-five-seconds-cmd/) <br>
 [Desligar/Reiniciar máquina remota por linha de comando (pt-BR)](https://social.technet.microsoft.com/wiki/contents/articles/4721.desligarreiniciar-maquina-remota-por-linha-de-comando-pt-br.aspx) <br>
 [Usando o comando Shutdown para reiniciar ou desligar um computador remotamente](https://wellingtonagapto.com.br/usando-o-comando-shutdown-para-reiniciar-ou-desligar-um-computador-remotamente/) <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[Super menu em bat parte 2](https://www.youtube.com/watch?v=Du8NCvptV2c&t=631s) <br>
+
 
