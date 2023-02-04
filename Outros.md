@@ -10,7 +10,7 @@
 [Copiar diretórios completos pela linha de comando](https://www.blogdainformatica.com.br/copiar-diretorios-completos-pela-linha-de-comando/) <br>
 [Backup Via Bat com Resposta no E-mail](https://www.youtube.com/watch?v=5KQN9JN_kv0) - [[ TOP ]] <br>
 [setar liguagem do CMD para UTF-8](https://superuser.com/questions/269818/change-default-code-page-of-windows-console-to-utf-8) <br>
-[Enviar e-mail pelo cmd batch/lote HD (COMMAND LINE SEND E-MAIL IN BATCH)](https://www.youtube.com/watch?v=5exTceJEnes&list=PLzeGWpM8TwAQQUwuOgszahn_NNhzMiMC_&index=16) <br>
+[Enviar e-mail pelo cmd batch/lote HD (COMMAND LINE SEND E-MAIL IN BATCH)](https://www.youtube.com/watch?v=5exTceJEnes&list=PLzeGWpM8TwAQQUwuOgszahn_NNhzMiMC_&index=16) - [[TOP]] <br>
 
 [Sobre xcopy - substituir pastas](http://aguiadeti.blogspot.com/2014/06/xcopy-script-para-copiar-arquivospastas.html) <br>
 [xcopy não funciona: NÚMERO DE PARÂMETROS INVÁLIDO](https://cursos.alura.com.br/forum/topico-xcopy-nao-funciona-numero-de-parametros-invalido-125043) <br>
