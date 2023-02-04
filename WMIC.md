@@ -7,6 +7,8 @@
 [nventário - Coletando informações de Hardware com WMIC](https://www.youtube.com/watch?v=6NWsLJ_i-9w) <br>
 [WMI - Windows Management Instrumentation - [#12] PowerShell for IT Professionals](https://www.youtube.com/watch?v=_NadlLhLldY) <br>
 
+[Home](https://github.com/Wanderson304/WMIC/wiki) <br>
+
 **Outros**
 
 [???]() <br>
