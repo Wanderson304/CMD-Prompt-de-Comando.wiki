@@ -14,5 +14,6 @@
 [Usando o comando Shutdown para reiniciar ou desligar um computador remotamente](https://wellingtonagapto.com.br/usando-o-comando-shutdown-para-reiniciar-ou-desligar-um-computador-remotamente/) <br>
 [Super menu em bat parte 2](https://www.youtube.com/watch?v=Du8NCvptV2c&t=631s) <br>
 [Adiconar espaço em uma linha // CMD](https://www.aplicativosandroid.com/como-escapar-de-espacos-em-caminhos-de-arquivo-na-linha-de-comando-do-windows/) <br>
+[Como deletar arquivos a partir do Prompt de Comando](https://www.softdownload.com.br/como-deletar-arquivos-pastas-prompt-comando-windows.html) <br>
 
 
