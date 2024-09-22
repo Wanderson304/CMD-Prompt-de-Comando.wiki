@@ -1,5 +1,7 @@
 **Formação**
 
+Associado a [Winget](https://github.com/Wanderson304/Windows-10/wiki/Winget) <br>
+
 0 - [Curso Básico de CMD](https://www.youtube.com/watch?v=ArJ-UCfZNhQ&list=PLr4IjHlzo00CrJUgGUtqVBLTSlT3WKTUB&index=1) <br>
 1 - [Curso CMD Batch Script ](https://www.youtube.com/watch?v=wru9jNgBvaI&list=PLO_mlVzHgDw02tItMApdR4MOpZB37162D) - OK<br>
 2 - [Scripts em CMD](https://www.youtube.com/watch?v=l50h2RaVsug&list=PLzeGWpM8TwAQQUwuOgszahn_NNhzMiMC_) - 17 - ... <br>
