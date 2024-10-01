@@ -2,6 +2,7 @@
 
 [Doc CMD](https://learn.microsoft.com/pt-br/windows-server/administration/windows-commands/windows-commands) <br>
 
+Associado a [Instalação Via CMD](https://github.com/Wanderson304/CMD-Prompt-de-Comando/wiki/Instala%C3%A7%C3%A3o-via-cmd) <br>
 Associado a [Winget](https://github.com/Wanderson304/Windows-10/wiki/Winget) <br>
 
 0 - [Curso Básico de CMD](https://www.youtube.com/watch?v=ArJ-UCfZNhQ&list=PLr4IjHlzo00CrJUgGUtqVBLTSlT3WKTUB&index=1) <br>
