@@ -7,7 +7,7 @@ Associado a [Winget](https://github.com/Wanderson304/Windows-10/wiki/Winget) <br
 
 0 - [Curso Básico de CMD](https://www.youtube.com/watch?v=ArJ-UCfZNhQ&list=PLr4IjHlzo00CrJUgGUtqVBLTSlT3WKTUB&index=1) <br>
 1 - [Curso CMD Batch Script ](https://www.youtube.com/watch?v=wru9jNgBvaI&list=PLO_mlVzHgDw02tItMApdR4MOpZB37162D) - [[Curso Base]] - OK<br>
-2 - [Scripts em CMD](https://www.youtube.com/watch?v=l50h2RaVsug&list=PLzeGWpM8TwAQQUwuOgszahn_NNhzMiMC_) - [[Curso Base]] - OK - 31 - ... <br>
+2 - [Scripts em CMD](https://www.youtube.com/watch?v=l50h2RaVsug&list=PLzeGWpM8TwAQQUwuOgszahn_NNhzMiMC_) - [[Curso Base]] - 31 - OK <br>
 3 - [Automatizando processos no Windows com CMD e .bat](https://www.udemy.com/course/automatizandocomcmd/) <br>
 4 - [Batch Script](https://www.youtube.com/watch?v=X3X_s_pP-yc&list=PLa6oFAQSlVU9OAyD6GLwd47aZwbMtCFC3) <br>
 
