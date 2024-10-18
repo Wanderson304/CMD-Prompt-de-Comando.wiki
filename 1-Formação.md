@@ -5,7 +5,7 @@
 Associado a [Instalação Via CMD](https://github.com/Wanderson304/CMD-Prompt-de-Comando/wiki/Instala%C3%A7%C3%A3o-via-cmd) <br>
 Associado a [Winget](https://github.com/Wanderson304/Windows-10/wiki/Winget) <br>
 
-0 - [Curso Básico de CMD](https://www.youtube.com/watch?v=ArJ-UCfZNhQ&list=PLr4IjHlzo00CrJUgGUtqVBLTSlT3WKTUB&index=1) <br>
+0 - [Curso Básico de CMD](https://www.youtube.com/watch?v=ArJ-UCfZNhQ&list=PLr4IjHlzo00CrJUgGUtqVBLTSlT3WKTUB&index=1) - Aula 01 - 10:00 <br>
 1 - [Curso CMD Batch Script ](https://www.youtube.com/watch?v=wru9jNgBvaI&list=PLO_mlVzHgDw02tItMApdR4MOpZB37162D) - [[Curso Base]] - OK<br>
 2 - [Scripts em CMD](https://www.youtube.com/watch?v=l50h2RaVsug&list=PLzeGWpM8TwAQQUwuOgszahn_NNhzMiMC_) - [[Curso Base]] - OK <br>
 3 - [Automatizando processos no Windows com CMD e .bat](https://www.udemy.com/course/automatizandocomcmd/) - ... <br>
