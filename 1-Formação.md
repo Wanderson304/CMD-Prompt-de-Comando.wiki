@@ -2,6 +2,7 @@
 
 [Doc CMD](https://learn.microsoft.com/pt-br/windows-server/administration/windows-commands/windows-commands) <br>
 
+Associado a [Windows 10/Formação](https://github.com/Wanderson304/Windows-10/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Instalação Via CMD](https://github.com/Wanderson304/CMD-Prompt-de-Comando/wiki/Instala%C3%A7%C3%A3o-via-cmd) <br>
 Associado a [Winget](https://github.com/Wanderson304/Windows-10/wiki/Winget) <br>
 
