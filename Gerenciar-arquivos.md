@@ -11,4 +11,5 @@
 [Curso rápido ROBOCOPY](https://www.youtube.com/watch?v=ArSKSLPVhgg&list=PLhvJ5SM0G08o-oeGIxmQ7o2CWZTR6a0cn) <br>
 [Automatizando backups com o comando ROBOCOPY](https://www.youtube.com/watch?v=oWzVGF8bzqs) - [[BASE]] <br>
 [COMO AUTOMATIZAR SEU BACKUP C/ROBOCOPY E O AGENDADOR DE TAREFAS](https://www.youtube.com/watch?v=7TIc0z6CU5c) <br>
+[Como realizar CÓPIA DE SEGURANÇA e SINCRONIZAR arquivos e pastas com ROBOCOPY](https://www.youtube.com/watch?v=x359jjif9Go&list=PLPU9zDUtTNCIOK9ndAI3CXls9HJCpm21O&index=3) <br>
 
