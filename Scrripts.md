@@ -1,5 +1,6 @@
 **Scrripts**
 
+[Script de manutenção do Windows](https://github.com/felipewehcode/Suporte_TI/tree/main) <br> 
 
 [[Validar se um texto ou caracter já existe dentro de um doc .txt]]
 
